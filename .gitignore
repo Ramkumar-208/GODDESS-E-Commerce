@@ -1,0 +1,44 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database and user data
+goddess.db
+*.sqlite
+*.sqlite3
+
+# User uploads
+static/uploads/*
+!static/uploads/.gitkeep
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local Flask signing secret
+.goddess_secret
+backups/
+*.db
+*.sqlite
+.venv/
+__pycache__/
+*.pyc
+.env
+.goddess_secret
